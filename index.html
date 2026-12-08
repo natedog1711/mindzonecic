@@ -94,10 +94,8 @@
     background:transparent;
     border:1px solid rgba(255,255,255,0.35);
   }
-  .nav-cta-youth{
-    background:linear-gradient(120deg, #e97c93, #6c5b9e);
-  }
-  .nav-mobile-panel .nav-cta-book, .nav-mobile-panel .nav-cta-youth{ margin-bottom:8px; }
+  .nav-mobile-panel .nav-cta-book{ margin-bottom:8px; }
+  .age-badge{ display:inline-flex; align-items:center; gap:8px; background:#fff; color:#4a3b78; border:2px solid #6c5b9e; border-radius:999px; padding:8px 18px; font-weight:700; font-size:1rem; margin:0 0 18px; box-shadow:0 2px 10px rgba(108,91,158,0.15); }
   /* ---------- HAMBURGER (mobile nav toggle) ---------- */
   .nav-toggle{
     display:none;
@@ -407,7 +405,6 @@
       <li><a class="navlink" href="/forms.html">Forms</a></li>
     </ul>
     <a class="nav-cta nav-cta-book" href="/booking.html">Free Consultation (30 mins)</a>
-    <a class="nav-cta nav-cta-youth" href="/youth-service.html">Youth Service</a>
     <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMobilePanel" aria-label="Open menu">
       <span></span>
     </button>
@@ -421,7 +418,6 @@
       <li><a class="navlink" href="/forms.html">Forms</a></li>
     </ul>
     <a class="nav-cta nav-cta-book" href="/booking.html">Free Consultation (30 mins)</a>
-    <a class="nav-cta nav-cta-youth" href="/youth-service.html">Youth Service</a>
   </div>
 </nav>
 
@@ -465,15 +461,12 @@
   })();
 </script>
 
-<a href="/youth-service.html" style="display:block; margin-top:74px; background:linear-gradient(120deg, #e97c93, #6c5b9e); color:#fff; text-decoration:none; text-align:center; padding:14px 16px; font-size:0.92rem; font-weight:700; letter-spacing:0.01em;">
-  🌱 New — Free counselling for young people (13–18). Tap to register interest →
-</a>
-
 <header class="hero" id="top">
   <div class="wrap">
     <div>
       <div class="hero-eyebrow">MindZone Community Counselling &amp; Psychotherapy — Scotland CIC</div>
       <h1>A quiet space to <em>be heard</em>, in the heart of West Dunbartonshire.</h1>
+      <div class="age-badge">✔ Working with clients 16+</div>
       <p class="lede">Fixed-fee counselling and psychotherapy for ages 16+, in person at our Counselling Cabin in Alexandria or online. Come as you are.</p>
       <p class="lede" style="margin-top:-8px;">New here? Start with a free 30-minute consultation call, primarily on Mondays — no cost, no obligation.</p>
       <div class="hero-ctas">
